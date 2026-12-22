@@ -1,0 +1,25 @@
+[project]
+name = "parametric-trees"
+version = "0.1.0"
+description = "Procedural trees: seven European species, every seed a different tree, exported as GLB."
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Marcin Dudek" }]
+requires-python = ">=3.12"
+dependencies = ["moderngl", "numpy", "pillow"]
+
+[project.scripts]
+parametric-trees = "parametric_trees.cli:main"
+
+[dependency-groups]
+dev = ["pytest", "ruff"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+ignore = ["E741"]
